@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreeMovie.web.id — Katalog Film Terbaru, Sinopsis & Trailer HD</title>
+  <meta name="description" content="Temukan film terbaru, sinopsis lengkap bahasa Indonesia, rating TMDB, daftar pemain, dan trailer resmi di FreeMovie.web.id." />
+  <link rel="canonical" href="https://freemovie.web.id/" />
+
+  <!-- Open Graph (Share WA / FB / Telegram) -->
+  <meta property="og:title" content="FreeMovie.web.id — Katalog Film Terbaru & Trailer HD" />
+  <meta property="og:description" content="Database film terbaru, sinopsis, rating, dan trailer resmi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://freemovie.web.id/" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json" id="dynamic-schema"></script>
+</head>
+<body>
+  <!-- Navbar Gaya TMDB -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html" class="logo">FREEMOVIE<span>.web.id</span></a>
+        <nav class="nav-links">
+          <a href="#trending">Trending</a>
+          <a href="#katalog">Film Terbaru</a>
+          <a href="#katalog" data-genre="27">Horror</a>
+          <a href="#katalog" data-genre="28">Action</a>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <span class="lang-badge">ID</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Bar Lebar -->
+  <section class="search-strip">
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Cari film, judul, atau kata kunci..." autocomplete="off" />
+      <button id="searchBtn">Cari</button>
+    </div>
+  </section>
+
+  <!-- Hero Banner Slider (Film Terbaru) -->
+  <section class="hero-slider" id="heroSlider">
+    <div class="slides-wrapper" id="slidesWrapper"></div>
+    <button class="slider-btn prev" id="prevSlide" aria-label="Sebelumnya">&#10094;</button>
+    <button class="slider-btn next" id="nextSlide" aria-label="Berikutnya">&#10095;</button>
+    <div class="slider-dots" id="sliderDots"></div>
+  </section>
+
+  <!-- Row Trending (Today / This Week) -->
+  <main class="main-content">
+    <section id="trending" class="section-block">
+      <div class="section-header">
+        <h2>Trending</h2>
+        <div class="toggle-group">
+          <button class="toggle-btn active" data-time="day">Today</button>
+          <button class="toggle-btn" data-time="week">This Week</button>
+        </div>
+      </div>
+      <div class="trending-row" id="trendingRow"></div>
+    </section>
+
+    <!-- Grid Katalog / Hasil Pencarian -->
+    <section id="katalog" class="section-block">
+      <div class="section-header">
+        <h2 id="katalogTitle">Film Populer</h2>
+      </div>
+      <div class="movie-grid" id="movieGrid"></div>
+    </section>
+  </main>
+
+  <!-- Modal Detail Film & Trailer / Slot Player -->
+  <div class="modal-overlay" id="movieModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 <strong>freemovie.web.id</strong> — Data film disediakan oleh TMDB API.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

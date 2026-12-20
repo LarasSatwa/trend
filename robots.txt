@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freemovie.web.id/sitemap.xml
