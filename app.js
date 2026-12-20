@@ -1,4 +1,4 @@
-const API_KEY = "0E7EF5FD-4ECB-4BBC-88B6-7CADB4D83F5F";
+const API_KEY = "57E90EA0-987F-450D-93B8-03387171DA15";
 const BASE_URL = "https://api4.thetvdb.com/v4";
 const PLACEHOLDER = "https://via.placeholder.com/300x450?text=No+Poster";
 
